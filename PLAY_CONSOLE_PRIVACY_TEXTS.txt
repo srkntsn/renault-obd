@@ -1,0 +1,22 @@
+PLAY CONSOLE PRIVACY / DISCLAIMER PACKAGE
+
+Privacy Policy URL:
+1. Create a public GitHub repository, for example: renault-obd
+2. Upload privacy_policy.html to the repository root or docs folder.
+3. Enable GitHub Pages.
+4. Use the public URL in Play Console.
+
+Suggested URL:
+https://YOUR_GITHUB_USERNAME.github.io/renault-obd/privacy_policy.html
+
+Store listing disclaimer:
+This is an independent OBD2 diagnostic app. It is not an official Renault app and is not affiliated with, endorsed by, or sponsored by Renault Group. Renault is used only to describe vehicle compatibility.
+
+Turkish store listing disclaimer:
+Bu uygulama bagimsiz bir OBD2 diagnostik uygulamasidir. Resmi Renault uygulamasi degildir; Renault Group ile bagli, onayli veya sponsorlu degildir. Renault ifadesi yalnizca arac uyumlulugunu aciklamak icin kullanilir.
+
+Safety warning:
+Diagnostic results are informational only. For brake, steering, airbag, safety system, overheating, fuel leak, severe engine, or drivability warnings, stop safely and consult a qualified professional service.
+
+Data safety short answer:
+The app processes OBD2 live data locally on the device and does not send OBD data, fault codes, service records, location data, or tester codes to our own server. Android may require location permission for Bluetooth scanning; the app does not share live location with other users.
